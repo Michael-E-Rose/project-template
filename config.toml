@@ -1,9 +1,11 @@
 [directories]
 input_dir = "input"
 figures_dir = "output/figures"
-statistics_dir = "output/statistics"
 maintenance_dir = "output/maintenance"
 tables_dir = "output/tables"
+
+[files]
+numbers_file = "output/numbers.tex"
 
 [datasets]
 crunchbase = "F:/Crunchbase/2024-03"

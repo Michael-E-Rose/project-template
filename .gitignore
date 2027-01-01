@@ -209,6 +209,15 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+# Personal settings for coding agents
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/agent-memory-local/
+.claude/worktrees/
+AGENTS.override.md
+.github/copilot/settings.local.json
+.aider*
+
 # R
 .Rhistory
 .RData

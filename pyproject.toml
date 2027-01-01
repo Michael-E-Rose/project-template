@@ -1,13 +1,13 @@
 [project]
-name = "Name of project"
+name = "name-of-project"
 description = "Description of project"
-author = "Your name here"
+authors = [{ name = "Michael E. Rose" }]
 readme = "README.md"
-license = { file = "LICENSE" }
-requires-python = "==3.14"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = "==3.14.*"
 classifiers = [
 	"Development Status :: 3 - Alpha",
-	"License :: OSI Approved :: MIT License",
 	"Intended Audience :: Science/Research",
 	"Natural Language :: English",
 	"Programming Language :: Python :: 3.14"
